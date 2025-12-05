@@ -1,2 +1,4 @@
-# cofrinhofaculdade
-Trabalho da faculdade para criação de um sistema que simula um Cofrinho.
+# Confrinho - Trabalho Programação Orientada Objetos
+Criar um sistema que funcione como um cofrinho utilizando Java.
+
+Desenvolvido por Alessandra Torres 🙋
